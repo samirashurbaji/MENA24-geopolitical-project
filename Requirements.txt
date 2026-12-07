@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+torch
+transformers
+scikit-learn
+requests
+pydantic 
